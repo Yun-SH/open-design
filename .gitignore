@@ -37,6 +37,7 @@ tsconfig.tsbuildinfo
 .opencode/
 .claude/
 .codex/
+.omx/
 
 # Commander task scratchpad; keep local task notes out of git by default.
 .task/
